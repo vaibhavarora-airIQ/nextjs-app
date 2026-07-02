@@ -16,7 +16,7 @@ import {
   Card,
   Button,
   Badge,
-} from "my-shared-utils";
+} from "shared-utils";
 
 export default function Home() {
   const [email, setEmail] = useState("");
@@ -289,7 +289,7 @@ export default function Home() {
             overflow: "auto",
           }}
         >
-          {`"my-shared-utils": "github:your-username/my-shared-utils#main"`}
+          {`"shared-utils": "github:vaibhavarora-airIQ/shared-utils"`}
         </pre>
       </div>
     </main>
